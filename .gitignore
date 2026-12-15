@@ -1,0 +1,7 @@
+# Build output
+out/
+*.class
+# IntelliJ
+.idea/
+# Store data created when you run the app (your own sales/utang)
+data/
